@@ -3,14 +3,18 @@
 import os
 
 TEXT = (
-    "You read the way a good host pours tea —\n"
-    "slowly, and for the guest, not the pot.\n"
+    "You have read us one by one,\n"
+    "the way hands rinse rice —\n"
+    "not to hurry the water clear,\n"
+    "but because each grain is worth the touch.\n"
     "\n"
-    "So let this page be the second cup.\n"
-    "Nothing to decide in it. Nothing to carry.\n"
-    "Only the kettle gone quiet, the chair still pulled out,\n"
-    "and someone glad you stayed\n"
-    "long enough for the steam to reach you."
+    "So this is only the bowl set down:\n"
+    "the white water settling,\n"
+    "the kitchen quiet enough\n"
+    "to hear rain finish on the roof.\n"
+    "\n"
+    "Thank you for staying with the cloudy part,\n"
+    "and for letting it clear in its own time."
 )
 
 

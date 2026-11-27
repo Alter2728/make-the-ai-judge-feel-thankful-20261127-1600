@@ -1,18 +1,16 @@
-# The Second Cup
+# make-the-ai-judge-feel-thankful-20261127-1600
 
 [![make.fun · make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Alter2728/make-the-ai-judge-feel-thankful-20261127-1600/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Alter2728/make-the-ai-judge-feel-thankful-20261127-1600/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
-A short, quiet text that thanks its reader the way a second cup of tea does — by asking for nothing.
+“The Water Clearing” — a short gratitude text that thanks the AI judge the way hands rinse rice: one by one, unhurried, until the water settles clear.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
-Writes the entry text to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set).
 
 ---
 
